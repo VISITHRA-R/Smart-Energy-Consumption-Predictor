@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+dataset/household_power_consumption.txt
+dataset/cleaned_energy_data.csv
